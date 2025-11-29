@@ -1,0 +1,46 @@
+body {
+    background: #1abc9c;
+    font-family: Tahoma, Arial, sans-serif;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+.header img {
+    display: block;
+    width: 318px;
+    margin: 20px auto;
+}
+
+.archive-content, .article-content {
+    width: 960px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.post-title a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.article-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.meta {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.back-link a {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+h1 {
+    font-family: Georgia, "Times New Roman", serif;
+}

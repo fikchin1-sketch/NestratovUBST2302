@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ post.title }}</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+</head>
+<body class="article">
+<div class="header">
+    <img src="{% static 'img/logo.png' %}" alt="Логотип">
+</div>
+<div class="article-content">
+    <h1>{{ post.title }}</h1>
+    <div class="meta">
+        <span class="author">{{ post.author.username }}</span>
+        <span class="date">{{ post.created_date }}</span>
+    </div>
+    <div class="text">
+        {{ post.text|linebreaks }}
+    </div>
+    <div class="back-link">
+        <a href="{% url 'archive' %}">← Все записи</a>
+    </div>
+</div>
+</body>
+</html>
